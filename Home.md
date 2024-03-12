@@ -6,3 +6,5 @@ Welcome to the test wiki!
 |cola|cola|cola|
 ---|---|---|
 |text|text|text|
+
+![](https://github.com/realjoker96/test/blob/main/images.jpg)
